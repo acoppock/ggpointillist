@@ -1,0 +1,4 @@
+^demo$
+^.*\.Rproj$
+^notes$
+^README\.md$

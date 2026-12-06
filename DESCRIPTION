@@ -1,0 +1,16 @@
+Package: ggpointillist
+Title: Pointillist Fills for 'ggplot2'
+Version: 0.0.0.9000
+Authors@R: person("Alexander", "Coppock", role = c("aut", "cre"))
+Description: Geoms that paint filled areas as fields of small, optically mixed dots in the manner of the pointillist painters. Dots are placed and coloured when the plot is drawn, with sizes set in millimetres on the page.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    farver,
+    ggplot2 (>= 3.5.0),
+    grid,
+    purrr,
+    tibble,
+    withr
+Config/roxygen2/version: 8.0.0
