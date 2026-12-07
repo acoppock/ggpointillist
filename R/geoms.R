@@ -80,6 +80,7 @@ NULL
 #' Each geom accepts the same aesthetics as its ggplot2 counterpart and paints the fill as a field of small dots. Dot positions and colours are computed when the plot is drawn, so sizes are physical lengths on the page and the look is the same at any panel size. The fill colour is the average the eye sees; individual dots wander around it in hue, chroma, and lightness.
 #'
 #' @inheritParams ggplot2::geom_col
+#' @param stat The statistical transformation to use on the data, as a string naming a ggplot2 stat (e.g. `"count"`, `"bin"`, `"density"`).
 #' @param dot_size Typical dot diameter in mm.
 #' @param spread How far dot colours wander from the fill: 0 paints every dot the fill colour, 1 is the default divisionist mix, 2 is loud.
 #' @param complement Share of dots painted in the complementary hue.
