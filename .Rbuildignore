@@ -2,3 +2,4 @@
 ^.*\.Rproj$
 ^notes$
 ^README\.md$
+^\.github$
